@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Unilever Company Sri Lanka</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    /* BASIC RESET */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background: #f7f7f7;
+    }
+    a { text-decoration: none; color: inherit; }
+
+    /* HEADER + NAV */
+    header {
+      background: #005cb9; /* Unilever-style blue */
+      color: #fff;
+      padding: 12px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .brand {
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+    nav {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+    nav a {
+      padding: 6px 10px;
+      border-radius: 4px;
+    }
+    nav a:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* LAYOUT */
+    .hero {
+      background: linear-gradient(135deg, #f0f7ff, #ffffff);
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 0.98rem;
+    }
+    .btn-primary {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 10px 18px;
+      background: #ff7e00;
+      color: #fff;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+    .btn-primary:hover {
+      background: #e16e00;
+    }
+
+    main {
+      max-width: 1100px;
+      margin: 20px auto 40px;
+      padding: 0 16px;
+    }
+
+    section {
+      padding: 32px 0;
+      border-bottom: 1px solid #e0e0e0;
+    }
+    section:last-of-type {
+      border-bottom: none;
+    }
+    section h2 {
+      font-size: 1.4rem;
+      margin-bottom: 16px;
+      color: #005cb9;
+    }
+    .section-intro {
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+      max-width: 750px;
+    }
+
+    /* BRANDS GRID */
+    .brands-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .brand-card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    }
+    .brand-card h3 {
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+    }
+    .brand-tagline {
+      font-size: 0.86rem;
+      color: #666;
+      margin-bottom: 6px;
+    }
+
+    /* TIPS + SUSTAINABILITY LISTS */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 8px;
+      padding: 16px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+      font-size: 0.92rem;
+    }
+    .card h3 {
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+    .card ul {
+      margin-left: 18px;
+      margin-top: 6px;
+    }
+    .card ul li {
+      padding-left: 2px;
+      margin-bottom: 4px;
+    }
+
+    /* ABOUT & CONTACT */
+    .columns {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    form label {
+      display: block;
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+      margin-top: 8px;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 8px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 0.9rem;
+    }
+    form textarea {
+      min-height: 80px;
+      resize: vertical;
+    }
+    form button {
+      margin-top: 10px;
+      padding: 9px 16px;
+      background: #005cb9;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      font-size: 0.9rem;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #004b96;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #003366;
+      color: #fff;
+      text-align: center;
+      padding: 12px;
+      font-size: 0.8rem;
+      margin-top: 20px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 1.6rem;
+      }
+      nav {
+        font-size: 0.86rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">Unilever Company Sri Lanka</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#brands">Our Brands</a>
+      <a href="#tips">Personal Care Tips</a>
+      <a href="#sustainability">Sustainability</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Everyday care for Sri Lankan families</h1>
+    <p>
+      Unilever Company Sri Lanka offers trusted personal care brands that help people
+      feel good, look good and get more out of life – from gentle skin care to
+      effective hair care and family hygiene solutions.
+    </p>
+    <a href="#brands" class="btn-primary">Explore our brands</a>
+  </section>
+
+  <main>
+
+    <!-- OUR BRANDS -->
+    <section id="brands">
+      <h2>Our Brands</h2>
+      <p class="section-intro">
+        The portfolio focuses on three core personal care ranges tailored for Sri Lankan
+        consumers: a moisturising beauty bar, a hair care range and a germ protection range.
+      </p>
+
+      <div class="brands-grid">
+        <div class="brand-card">
+          <h3>Dove – Beauty & Care</h3>
+          <p class="brand-tagline">Soft, moisturised skin for everyday confidence.</p>
+          <p>
+            A gentle beauty bar and body wash range enriched with moisturising cream,
+            designed for normal to dry skin and suitable for daily use.
+          </p>
+        </div>
+
+        <div class="brand-card">
+          <h3>Sunsilk – Hair Care</h3>
+          <p class="brand-tagline">Stronger, smoother hair that can handle daily life.</p>
+          <p>
+            Shampoos and conditioners created for South Asian hair needs, including variants
+            for dry and damaged hair, oily scalp and hair fall control.
+          </p>
+        </div>
+
+        <div class="brand-card">
+          <h3>Lifebuoy – Germ Protection</h3>
+          <p class="brand-tagline">Trusted protection for the whole family.</p>
+          <p>
+            Antibacterial soaps and handwash solutions that support good hygiene habits and
+            help families stay protected from germs in their daily routines.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERSONAL CARE TIPS -->
+    <section id="tips">
+      <h2>Personal Care Tips</h2>
+      <p class="section-intro">
+        The website will host simple, science‑based tips that encourage better skin care,
+        hair care and hygiene habits, aligned with the brand promise.
+      </p>
+
+      <div class="two-col">
+        <div class="card">
+          <h3>Skin care with Dove</h3>
+          <ul>
+            <li>Use lukewarm, not hot, water to avoid drying out skin.</li>
+            <li>Choose a gentle cleansing bar with added moisturisers for daily use.</li>
+            <li>Pat skin dry with a towel and follow with a light body lotion.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Hair care with Sunsilk</h3>
+          <ul>
+            <li>Select a shampoo variant that matches your hair type and concern.</li>
+            <li>Massage the scalp gently with fingertips to stimulate circulation.</li>
+            <li>Use conditioner mainly on mid‑lengths and ends, not the scalp.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Hygiene with Lifebuoy</h3>
+          <ul>
+            <li>Wash hands with soap for at least 20 seconds at key moments.</li>
+            <li>Teach children a simple handwashing routine using songs or visuals.</li>
+            <li>Keep liquid handwash near sinks at home and in shared spaces.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUSTAINABILITY -->
+    <section id="sustainability">
+      <h2>Sustainability in Sri Lanka</h2>
+      <p class="section-intro">
+        Unilever‑inspired brands increasingly highlight sustainability, from responsible
+        sourcing to plastic reduction and community partnerships in Sri Lanka.[web:29][web:32][web:120]
+      </p>
+
+      <div class="two-col">
+        <div class="card">
+          <h3>Our local commitments</h3>
+          <ul>
+            <li>Reduce plastic usage in packaging where feasible.</li>
+            <li>Support school‑based hygiene education programmes.</li>
+            <li>Partner with local stakeholders on waste‑management initiatives.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>How consumers can help</h3>
+          <ul>
+            <li>Refill or recycle packaging where collection points exist.</li>
+            <li>Use water and energy responsibly during daily routines.</li>
+            <li>Spread awareness of hygiene and sustainability in communities.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & CONTACT -->
+    <section id="about">
+      <h2>About Us</h2>
+      <div class="columns">
+        <div>
+          <p class="section-intro">
+            Unilever Company Sri Lanka is a hypothetical FMCG business created for a digital
+            strategy assignment. The brand reflects the role that personal care products
+            play in helping Sri Lankans manage busy, modern lifestyles.
+          </p>
+          <p class="section-intro">
+            The company focuses on building strong local relevance, combining global‑style
+            product innovation with insights about Sri Lankan consumers, channels and culture.
+          </p>
+        </div>
+
+        <div id="contact">
+          <h2>Contact Us</h2>
+          <p class="section-intro">
+            Visitors can reach the company through a simple contact form for product
+            inquiries, feedback and partnership opportunities.
+          </p>
+          <form>
+            <label for="name">Name</label>
+            <input id="name" type="text" placeholder="Your name" />
+
+            <label for="email">Email</label>
+            <input id="email" type="email" placeholder="you@example.com" />
+
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Your question or feedback"></textarea>
+
+            <button type="submit">Send Message (mock)</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    &copy; 2025 Unilever Company Sri Lanka – Mock website created for academic purposes.
+  </footer>
+
+</body>
+</html>
